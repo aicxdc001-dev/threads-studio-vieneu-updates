@@ -1,3 +1,9 @@
+<!-- turbo-legacy-301 -->
+> **Turbo 3.0.0 lên 3.0.1:** Trong tool, chọn **Tùy chọn → Kiểm tra cập nhật → Cập nhật ngay**. Không cần tải file riêng hay chọn lại thư mục.
+>
+> Gói 3.0.1 ở mục Latest dành cho **Turbo 3.0.0**. Gói này không tự chuyển các phiên bản VieNeu 2.x sang Turbo. Sau khi cập nhật, Turbo 3.0.1 dùng kênh Turbo riêng.
+<!-- /turbo-legacy-301 -->
+
 # Threads Studio – VieNeu
 
 Kênh phân phối bản cập nhật chính thức qua GitHub Releases.
