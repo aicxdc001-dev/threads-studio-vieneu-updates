@@ -1,7 +1,9 @@
 <!-- turbo-legacy-301 -->
-> **Turbo 3.0.0 lên 3.0.1:** Trong tool, chọn **Tùy chọn → Kiểm tra cập nhật → Cập nhật ngay**. Không cần tải file riêng hay chọn lại thư mục.
+> **Cập nhật lên Turbo 3.0.1 cho các bản phát hành từ 05/11/2026:** hỗ trợ **2.3.1-vieneu.2, .3**, **2.3.2-vieneu.1 đến .19** và **Turbo 3.0.0**.
 >
-> Gói 3.0.1 ở mục Latest dành cho **Turbo 3.0.0**. Gói này không tự chuyển các phiên bản VieNeu 2.x sang Turbo. Sau khi cập nhật, Turbo 3.0.1 dùng kênh Turbo riêng.
+> Trong tool, chọn **Tùy chọn → Kiểm tra cập nhật → Cập nhật ngay**. Không cần tải file riêng hay chọn lại thư mục. Giữ key, API key, đăng nhập, bố cục và dữ liệu.
+>
+> **Máy đã lên 3.0.1 được bỏ qua**, không tải hoặc cài lại. Sau khi cập nhật, Turbo 3.0.1 dùng kênh Turbo riêng. Các gói Turbo đã cập nhật thành công ngày 20/11 được giữ nguyên.
 <!-- /turbo-legacy-301 -->
 
 # Threads Studio – VieNeu
