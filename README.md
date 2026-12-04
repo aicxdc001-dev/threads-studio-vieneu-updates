@@ -1,26 +1,27 @@
-<!-- turbo-legacy-301 -->
-> **Cập nhật lên Turbo 3.0.1 cho các bản phát hành từ 05/11/2026:** hỗ trợ **2.3.1-vieneu.2, .3**, **2.3.2-vieneu.1 đến .19** và **Turbo 3.0.0**.
->
-> Trong tool, chọn **Tùy chọn → Kiểm tra cập nhật → Cập nhật ngay**. Không cần tải file riêng hay chọn lại thư mục. Giữ key, API key, đăng nhập, bố cục và dữ liệu.
->
-> **Máy đã lên 3.0.1 được bỏ qua**, không tải hoặc cài lại. Sau khi cập nhật, Turbo 3.0.1 dùng kênh Turbo riêng. Các gói Turbo đã cập nhật thành công ngày 20/11 được giữ nguyên.
-<!-- /turbo-legacy-301 -->
+# Threads Studio · Kênh cập nhật tương thích
 
-# Threads Studio – VieNeu
+Bản cập nhật hiện tại: **4.0.0**.
 
-Kênh phân phối bản cập nhật chính thức qua GitHub Releases.
+Khách đang dùng **3.0.1** mở **Tùy chọn → Kiểm tra cập nhật → Cập nhật ngay**.
+Tool tự tải, kiểm tra SHA-256, sao lưu chương trình cũ và mở lại 4.0.0.
+Không cần tải hoặc giải nén lại bộ RAR; không cần tài khoản GitHub.
 
-## Khách hàng cập nhật tool
+Gói cập nhật chỉ thay **Threads Studio.exe** và **BUILD-INFO.json**. Giữ dữ liệu,
+key bản quyền, API key, đăng nhập, bố cục, thư mục media và video đã tạo.
+Dùng lại VieNeu, Chromium, Python và FFmpeg của bộ đã cài đầy đủ.
 
-**Đang dùng VieNeu 2.1.0–2.1.2:** tải [gói bật Auto Update 2.1.4](https://github.com/aicxdc001-dev/threads-studio-vieneu-updates/releases/download/v2.1.4/ThreadsStudio-Bat-AutoUpdate-2.1.4.exe). Hoàn tất tác vụ và đóng tool, mở gói cập nhật, chọn đúng EXE trong thư mục bộ VieNeu đã giải nén đầy đủ rồi bấm **Cập nhật Threads Studio**. Dữ liệu, key và thiết lập đã lưu được giữ tại chỗ. Gói này dùng cho bộ VieNeu có sẵn tài nguyên.
+## Điểm mới so với 3.0.1
 
-**Đã dùng bản có Auto Update:** mở tool để tự kiểm tra, hoặc vào **Tùy chọn → Kiểm tra cập nhật**. Khi có thông báo, xem nội dung thay đổi rồi bấm **Cập nhật ngay**.
+- Xem trước lớn hơn và chỉ để xem; thông số bố cục chuyển sang bên trái.
+- Chọn Meme hoặc Sound Effects độc lập cho bài chính và từng bình luận.
+- Mỗi loại có Tự chọn / Ramdom; mỗi đoạn chỉ dùng một loại hiệu ứng.
+- Ô **Ramdom Meme & Sound Effects** tự phân bố toàn bài, phát hiệu ứng ở **1.2×**,
+  giữ cao độ âm thanh. Chọn riêng từng đoạn vẫn 1×. Lời đọc, video nền và nhạc
+  không bị tăng tốc bởi ô này.
+- Watermark chữ mờ di chuyển; video nền có Vòng Lặp / Ramdom.
+- Thẻ bình luận đồng bộ chữ và dòng tương tác; tự bỏ qua bình luận chứa link.
+- Kết quả chỉ giữ video hoàn tất để chọn phát; dọn sản phẩm lỗi/dở dang.
 
-Khách chỉ cần Internet, **không cần tài khoản GitHub và không cần API key để cập nhật**.
+Kênh này phục vụ cả các bản 3.0.1 còn trỏ về kênh VieNeu cũ. Sau khi cập nhật, chương trình chuyển sang kênh Turbo. Phạm vi phiên bản nền tối thiểu đã hỗ trợ trước đây được giữ nguyên.
 
-- Kiểm tra/tải trong nền, có tiến trình.
-- Xác minh SHA-256 trước khi cài.
-- Sao lưu và khôi phục nếu cập nhật hoặc khởi động bản mới thất bại.
-- Cập nhật chương trình, giữ dữ liệu khách và tài nguyên đã có.
-
-[Xem các bản phát hành](https://github.com/aicxdc001-dev/threads-studio-vieneu-updates/releases)
+[Xem bản phát hành 4.0.0](https://github.com/aicxdc001-dev/threads-studio-vieneu-updates/releases/tag/v4.0.0). Các bản đã ở 4.0.0 không bị tải/cài lại cùng phiên bản.
